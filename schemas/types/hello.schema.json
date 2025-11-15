@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/dsip/hello.schema.json",
+  "title": "HELLO",
+  "type": "object",
+  "required": ["agent_id","name","version","capabilities"],
+  "properties": {
+    "agent_id": {"type": "string"},
+    "name": {"type": "string"},
+    "version": {"type": "string"},
+    "capabilities": {"type": "array", "items": {"type": "string"}},
+    "meta": {"type": "object"}
+  },
+  "additionalProperties": false
+}

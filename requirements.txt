@@ -1,0 +1,10 @@
+# Core runtime deps
+pydantic>=2.4,<3
+requests>=2.31
+zeroconf>=0.128.0
+
+# Optional: enable LLM-backed features (configure your provider separately)
+# openai>=1.0.0
+
+# Optional: dotenv for local env management
+# python-dotenv>=1.0.0

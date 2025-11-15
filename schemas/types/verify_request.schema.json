@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/dsip/verify_request.schema.json",
+  "title": "VERIFY_REQUEST",
+  "type": "object",
+  "required": ["task_id","criteria","target_msg_id"],
+  "properties": {
+    "task_id": {"type": "string"},
+    "criteria": {"type": "array", "items": {"type": "string"}},
+    "target_msg_id": {"type": "string"}
+  },
+  "additionalProperties": false
+}

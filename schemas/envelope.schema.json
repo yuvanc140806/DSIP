@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/dsip/envelope.schema.json",
+  "title": "DSIP Envelope v0",
+  "type": "object",
+  "required": ["msg_id", "type", "from", "timestamp", "payload"],
+  "properties": {
+    "msg_id": {"type": "string"},
+    "type": {"enum": [
+      "TASK_BROADCAST","TASK_BID","CONTEXT_SHARE","WORK_SUBMIT","VERIFY_REQUEST","ACK","ERROR","HELLO","WELCOME"
+    ]},
+    "from": {"type": "string"},
+    "to": {"type": ["string","null"]},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "ttl": {"type": "integer", "minimum": 0},
+    "correlation_id": {"type": "string"},
+    "reply_to": {"type": "string"},
+    "payload": {"type": "object"}
+  },
+  "additionalProperties": false
+}

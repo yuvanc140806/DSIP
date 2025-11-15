@@ -1,0 +1,6 @@
+{
+  "planner": {"agent_id": "planner", "host": "127.0.0.1", "port": 9101, "capabilities": ["plan"]},
+  "worker1": {"agent_id": "worker1", "host": "127.0.0.1", "port": 9102, "capabilities": ["execute_step1", "research"]},
+  "worker2": {"agent_id": "worker2", "host": "127.0.0.1", "port": 9103, "capabilities": ["execute_step2", "summarize"]},
+  "critic":  {"agent_id": "critic",  "host": "127.0.0.1", "port": 9104, "capabilities": ["verify"]}
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/dsip/welcome.schema.json",
+  "title": "WELCOME",
+  "type": "object",
+  "required": ["server_id","session_id","accepted","features"],
+  "properties": {
+    "server_id": {"type": "string"},
+    "session_id": {"type": "string"},
+    "accepted": {"type": "boolean"},
+    "reason": {"type": "string"},
+    "features": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,45 @@
+{
+  "worker1": {
+    "global": {
+      "bids": 4,
+      "submits": 4
+    },
+    "last_ts": 1762965893,
+    "caps": {
+      "research": {
+        "bids": 2,
+        "submits": 2
+      }
+    }
+  },
+  "worker2": {
+    "global": {
+      "bids": 4,
+      "submits": 4
+    },
+    "last_ts": 1762965894,
+    "caps": {
+      "summarize": {
+        "bids": 2,
+        "submits": 2
+      }
+    }
+  },
+  "critic": {
+    "global": {
+      "verify_performed": 2
+    },
+    "last_ts": 1762965894
+  },
+  "planner": {
+    "global": {
+      "verify_fail": 2
+    },
+    "caps": {
+      "verify": {
+        "verify_fail": 2
+      }
+    },
+    "last_ts": 1762965894
+  }
+}

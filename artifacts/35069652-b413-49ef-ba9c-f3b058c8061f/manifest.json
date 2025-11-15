@@ -1,0 +1,18 @@
+{
+  "artifacts": [
+    {
+      "path": "C:\\Users\\C. Tinesh Karthick\\Desktop\\DSIP\\artifacts\\35069652-b413-49ef-ba9c-f3b058c8061f\\research_findings.json",
+      "sha256": "bd6d052ec84d9152584a72a83e7b9026b006283edd01276f82b4f12c4acfc685",
+      "size": "123",
+      "mimetype": "application/json",
+      "cas": "C:\\Users\\C. Tinesh Karthick\\Desktop\\DSIP\\artifacts\\cas\\bd\\6d052ec84d9152584a72a83e7b9026b006283edd01276f82b4f12c4acfc685"
+    },
+    {
+      "path": "C:\\Users\\C. Tinesh Karthick\\Desktop\\DSIP\\artifacts\\35069652-b413-49ef-ba9c-f3b058c8061f\\summary.txt",
+      "sha256": "4f9f575c28c5df1f96b4a343f798107fbefbec20341124f95265bcbd68da3469",
+      "size": "13",
+      "mimetype": "text/plain",
+      "cas": "C:\\Users\\C. Tinesh Karthick\\Desktop\\DSIP\\artifacts\\cas\\4f\\9f575c28c5df1f96b4a343f798107fbefbec20341124f95265bcbd68da3469"
+    }
+  ]
+}

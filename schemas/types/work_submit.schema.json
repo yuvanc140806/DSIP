@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/dsip/work_submit.schema.json",
+  "title": "WORK_SUBMIT",
+  "type": "object",
+  "required": ["task_id","stage","result"],
+  "properties": {
+    "task_id": {"type": "string"},
+    "stage": {"type": "string"},
+    "result": {"type": "object"},
+    "artifacts": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

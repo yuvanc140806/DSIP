@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.org/dsip/context_share.schema.json",
+  "title": "CONTEXT_SHARE",
+  "type": "object",
+  "required": ["task_id","context"],
+  "properties": {
+    "task_id": {"type": "string"},
+    "context": {"type": "object"},
+    "artifacts": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}
